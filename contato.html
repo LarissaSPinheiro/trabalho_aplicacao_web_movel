@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Online</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 10px;
+           
+        }
+
+         /* MENU */
+        nav {
+            background-color: #f4f4f4;;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        li {
+            margin: 0;
+        }
+
+        a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: #506E6A;
+        }
+
+        a:hover {
+            background-color:#3e5754;
+            color: white;
+        }
+
+        /* CONTEÚDO */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin-top: 20px;
+        }
+
+        .infos {
+            background-color: white;
+            grid-column: 1 / 4;
+            border: 1px solid black;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #0000001a;
+            padding: 20px;
+        }
+
+        /* FORMULÁRIO */
+        form {
+            max-width: 500px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #506E6A;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background-color: #3e5754;
+        }
+
+        footer {
+            background-color: #eaeaea;
+            color: #555;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+
+            ul {
+                display: block;
+            }
+
+            li {
+                border-bottom: 1px solid #506E6A;
+            }
+
+            li:last-child {
+                border-bottom: none;
+            }
+
+            a {
+                text-align: center;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .infos {
+                grid-column: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--Menu de navegação entre as páginas-->
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="infos"> 
+            <h3>Contato:</h3>              
+            <form id="formContato">
+                <label>Nome:</label>
+                <input type="text" id="nome">
+
+                <label>Email:</label>
+                <input type="email" id="email">
+
+                <label>Mensagem:</label>
+                <textarea id="mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+
+             </form>          
+        </div> 
+    </div>    
+    <script>
+        document.getElementById("formContato").addEventListener("submit", function(event) {
+
+            event.preventDefault(); // impede o envio padrão
+
+            let nome = document.getElementById("nome").value;
+            let email = document.getElementById("email").value;
+            let mensagem = document.getElementById("mensagem").value;
+
+            // validação simples
+            if (nome === "" || email === "" || mensagem === "") {
+                alert("Preencha todos os campos!");
+                return;
+            }
+
+            // validação básica de email
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("Digite um email válido!");
+                return;
+            }
+
+            // sucesso
+            alert("Mensagem enviada com sucesso!");
+
+            // limpar campos
+            document.getElementById("formContato").reset();
+        });
+    </script>
+    <!--Rodapé da página-->
+    <footer class="footer">
+        <p>© 2026 Larissa Pinheiro • Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

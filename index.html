@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Online</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 10px;
+           
+        }
+
+         /* MENU */
+        nav {
+            background-color: #f4f4f4;;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        li {
+            margin: 0;
+        }
+
+        a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: #506E6A;
+        }
+
+        a:hover {
+            background-color:#3e5754;
+            color: white;
+        }
+
+        /* CONTEÚDO */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin-top: 20px;
+        }
+
+        .infos {
+            background-color: white;
+            grid-column: 1 / 4;
+            border: 1px solid black;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #0000001a;
+            padding: 20px;
+        }
+
+        button {
+            background-color: #506E6A;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background-color: #3e5754;
+        }
+
+        footer {
+            background-color: #eaeaea;
+            color: #555;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+
+            ul {
+                display: block;
+            }
+
+            li {
+                border-bottom: 1px solid #506E6A;
+            }
+
+            li:last-child {
+                border-bottom: none;
+            }
+
+            a {
+                text-align: center;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .infos {
+                grid-column: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        
+    </header>
+    <!--Menu de navegação entre as páginas-->
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Sobre mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="infos"> 
+            <h3>Sobre mim:</h3>
+              
+            <!--Conteúdo exibido-->
+            <p>Me chamo Larissa Stefen Pinheiro, tenho 28 anos e resido na cidade de Novo Hamburgo, Rio Grande do Sul. Atuo na área de análise e desenvolvimento de sistemas a oito anos em uma empresa desenvolvedora de softwate de prateleira para área de revisão de tributos. Hoje atuo na gestão, manutenção e monitoramento da infraestrutura de servidores e redes. Realizando também o desenvolvimento de novos produtos, testes voltados para a experiência do usuário. </p>
+            <p>Meu principal hobbie hoje é ir à academia. Por ter um filho pequeno, de apenas dois anos, dedico a maior parte do meu tempo livre a realizar atividades com ele, então além da academia, gosto de fazer passeios para parques, shoppings. Lugares onde podemos criar memórias juntos.</p>            
+        </div> 
+    </div>    
+    <!--Rodapé da página-->
+    <footer class="footer">
+        <p>© 2026 Larissa Pinheiro • Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
